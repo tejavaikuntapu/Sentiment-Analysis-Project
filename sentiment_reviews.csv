@@ -1,0 +1,21 @@
+review,sentiment
+"This movie was amazing and wonderful",positive
+"I really loved this product",positive
+"Excellent quality and great service",positive
+"I am very happy with my purchase",positive
+"This is the best experience ever",positive
+"The food was delicious and tasty",positive
+"Very good product, highly recommended",positive
+"The service was fantastic",positive
+"I enjoyed using this application",positive
+"Absolutely brilliant experience",positive
+"This movie was boring and terrible",negative
+"I hate this product",negative
+"Very poor quality and bad service",negative
+"I am disappointed with my purchase",negative
+"Worst experience ever",negative
+"The food was cold and tasteless",negative
+"Not worth the money",negative
+"The service was horrible",negative
+"I regret buying this product",negative
+"Completely waste of time",negative
